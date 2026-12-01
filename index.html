@@ -1,178 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <img src="pic.jpeg" alt="Chidera Eziefule" 
-     style="width:180px; border-radius:50%; margin-bottom:15px;">
-  <title>Chidera Cindy Eziefule - Psychology Portfolio</title>
-  <style>
-    .gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 15px;
-  justify-items: center;
-}
-
-.gallery img {
-  width: 100%;
-  max-width: 250px;   /* <-- limit maximum width */
-  height: auto;
-  border-radius: 8px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  transition: transform 0.3s;
-}
-
-.gallery img:hover {
-  transform: scale(1.05);
-}
-}
-    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; background: #fdfdfd; color: #333; }
-    header {}
-    header h1 { margin: 0; font-size: 2.5em; }
-    header p { margin: 10px 0; font-size: 1.2em; }
-    nav { background: #eee; padding: 10px; text-align: center; }
-    nav a { margin: 0 15px; text-decoration: none; color: #004080; font-weight: bold; }
-    section { padding: 30px 20px; max-width: 900px; margin: auto; }
-    h2 { color: #004080; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
-    ul { list-style-type: square; margin-left: 20px; }
-    footer { background: #004080; color: white; text-align: center; padding: 15px; margin-top: 25px; }
-    .contact-info a { color: #004080; text-decoration: none; font-weight: bold; }
-    .highlight { color: #004080; font-weight: bold; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cindy Chidera Eziefule | Psychology, research and social impact</title>
+<meta name="description" content="Psychology graduate and programme coordinator working at the intersection of psychology, research, mental health advocacy and community impact. Based in Ibadan, Nigeria.">
+<meta property="og:title" content="Cindy Chidera Eziefule">
+<meta property="og:description" content="Psychology, research, mental health advocacy and social impact.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A7%A0%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e8;--surface:#efe7d6;--ink:#1d2838;--muted:#4f5a69;--accent:#7b2d3b;--bronze:#8a6a3b;--line:#d8cdb6;
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141b26;--surface:#1c2533;--ink:#f1ebdd;--muted:#b3b9c4;--accent:#e0a1ac;--bronze:#d2b07a;--line:#2f3a4b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141b26;--surface:#1c2533;--ink:#f1ebdd;--muted:#b3b9c4;--accent:#e0a1ac;--bronze:#d2b07a;--line:#2f3a4b;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:var(--ink);color:var(--bg);padding:.5rem 1rem;z-index:20}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:11}
+nav{max-width:70rem;margin:auto;padding:.9rem 1.5rem;display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+nav .mark{font:600 1.15rem var(--serif);color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:500;padding-bottom:2px;border-bottom:2px solid transparent}
+nav ul a:hover,nav ul a.on{color:var(--ink);border-color:var(--accent)}
+main,footer{max-width:70rem;margin:auto;padding:0 1.5rem}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;align-items:center;padding:5rem 0 4rem}
+h1{font:600 clamp(2.8rem,7vw,5.2rem)/1.02 var(--serif);letter-spacing:-.02em;margin:0 0 1.2rem}
+.tag{font:400 1.2rem/1.5 var(--serif);color:var(--accent);margin:0 0 1.2rem}
+.lead{max-width:36rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;border-radius:2px}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--accent)}.btn.fill:hover{background:var(--accent);color:var(--bg)}
+.portrait{aspect-ratio:4/5;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;border-radius:200px 200px 2px 2px;font:400 5rem var(--serif);color:var(--bronze)}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(1.8rem,4vw,2.6rem)/1.1 var(--serif);margin:0 0 2rem;letter-spacing:-.01em}
+h3{font:600 1.3rem/1.25 var(--serif);margin:0 0 .4rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2.2rem}
+.cols p,.row p{margin:0;color:var(--muted)}
+.row{display:grid;grid-template-columns:12rem 1fr;gap:.5rem 2.5rem;padding:1.4rem 0;border-bottom:1px solid var(--line)}
+.row:first-of-type{padding-top:0}
+.when{color:var(--bronze);font-weight:600}
+.note{background:var(--surface);padding:1.4rem 1.6rem;border-left:4px solid var(--bronze);max-width:44rem;margin-top:2rem}
+.narrow{max-width:44rem}
+footer{padding:2.5rem 1.5rem 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:3rem}.portrait{max-width:16rem;font-size:4rem}.row{grid-template-columns:1fr}nav ul{gap:1rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>Cindy Chidera Eziefule</h1>
-    <p>B.Sc. Psychology | Mental Health Advocate | Program Manager</p>
-    <p>📍 Ibadan, Nigeria | ✉️ <a href="mailto:derazie94@gmail.com" style="color:white;">derazie94@gmail.com</a></p>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Main">
+<a class="mark" href="#home">Cindy Chidera Eziefule</a>
+<ul><li><a href="#about">About</a></li><li><a href="#research">Research</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav></header>
+<main id="main">
+<div class="hero" id="home">
+<div>
+<h1>Cindy Chidera Eziefule</h1>
+<p class="tag">Psychology, research, mental health advocacy and social impact</p>
+<p class="lead">I am interested in understanding people and the experiences that shape their lives. My work sits where psychology meets community programmes: coordinating school-based mental health awareness, supporting volunteers, and asking how evidence can improve what we do on the ground.</p>
+<div class="btns"><a class="btn fill" href="#projects">Explore my work</a><a class="btn" href="CV_Cindychiderae.pdf">Download CV</a></div>
+</div>
+<div class="portrait" role="img" aria-label="Portrait placeholder showing the initials CE">CE</div>
+</div>
 
-  <nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#experience">Experience</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I am a psychology graduate passionate about advancing mental health awareness, youth development,
-      and community wellbeing. Through leadership as a project coordinator, student association executive,
-      and community advocate, I combine academic knowledge with real-world action.
-      My goal is to pursue postgraduate study and research focusing on mental health interventions
-      and cross-cultural wellbeing while supporting evidence-based policies that empower young people in Africa.
-    </p>
-  </section>
-
-  <section id="education">
-    <h2>Education</h2>
-    <p><span class="highlight">Redeemer’s University, Ede, Osun State, Nigeria</span><br>
-      B.Sc. Psychology, Second Class Upper (2:1) — 2012–2016</p>
-    <ul>
-      <li>Undergraduate Research Assistant — <em>“Blood, Joy and Tears: Menarche Narratives of Undergraduate Females in a Nigerian Private University.”</em></li>
-      <li>Vice President, Redeemer’s University Behavioral Sciences Students’ Association (RUBSSA)</li>
-    </ul>
-    <p><span class="highlight">Zamani College, Kaduna</span><br>
-      Senior School Leaving Certificate — 2005–2011</p>
-  </section>
-
-  <section id="experience">
-    <h2>Professional & Leadership Experience</h2>
-    <h3>Project Coordinator — Ebenezer Victoria Foundation (EVF), Ibadan | Apr 2022 – Present</h3>
-    <ul>
-      <li>Designed and delivered mental health awareness programs, reaching 1,000+ secondary students.</li>
-      <li>Founded the Bright Mindz Club on mindfulness, self‑care, self‑esteem, and emotional regulation.</li>
-      <li>Coordinated vocational training initiatives for disadvantaged youth with certificates provided.</li>
-      <li>Managed volunteers, engaged stakeholders, and prepared project outcome reports.</li>
-      <li>Partnered with schools, NGOs, and government officials to reduce mental health stigma.</li>
-    </ul>
-
-    <h3>Executive Assistant — Brightway Travel & Tours Ltd, Kaduna | 2017 – 2021</h3>
-    <ul>
-      <li>Managed daily operations, events, correspondence, and financial records.</li>
-    </ul>
-
-    <h3>Administrative Staff — Delta State Sports Commission, Asaba | 2016 – 2017</h3>
-    <ul>
-      <li>Handled departmental correspondence, client service, and filing systems.</li>
-    </ul>
-
-    <h3>Research Assistant — Redeemer’s University Department of Psychology | 2014</h3>
-    <ul>
-      <li>Conducted school‑based data collection for psychology research projects.</li>
-      <li>Applied quantitative and qualitative methods in cross‑cultural mental health research.</li>
-    </ul>
-  </section>
-
-  <section id="achievements">
-    <h2>Achievements & Leadership</h2>
-    <ul>
-      <li>Delegate, UN Secondary Schools Model UN Conference (NISSMUN), 2009</li>
-      <li>Graduate, Citizenship & Leadership Training, 2009</li>
-      <li>Project Management Professional Training, 2012</li>
-      <li>Vice President, RUBSSA (2015–2016)</li>
-      <li>Member, NDLEA/NYSC Drug Free Club (2017)</li>
-      <li>Member, Nigerian Psychological Association (since 2013)</li>
-    </ul>
-  </section>
-
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul>
-      <li>Leadership & Project Management</li>
-      <li>Community Engagement & Advocacy</li>
-      <li>Academic Research (Qualitative & Quantitative)</li>
-      <li>Report Writing & Documentation</li>
-      <li>Communication & Public Speaking</li>
-      <li>Microsoft Office Suite</li>
-    </ul>
-  </section>
-
-  <section id="contact" class="contact-info">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:derazie94@gmail.com">derazie94@gmail.com</a></p>
-    <p>Phone: +234 803 280 3136</p>
-    <p><a href="CV_Cindychiderae.pdf" target="_blank">📄 Download My CV</a></p>
-    <p>Location: Ibadan, Nigeria</p>
-    <p>LinkedIn: <a href="#">http://linkedin.com/in/cindy-eziefule</a></p>
-  </section>
-
-  <section id="gallery">
-  <h2>Project Gallery</h2>
-  <div class="gallery">
-    <img src="photo 1.jpeg" alt="Bright Mindz Workshop">
-    <img src="photo 2.jpeg" alt="Mental Health Awareness Campaign">
-    <img src="photo 3.jpg" alt="Skill A Future Vocational Training Program">
-    <img src="photo 4.jpg" alt="Pad A Girl">
-    <img src="photo 5.jpg" alt="Doing The Right Thing Conference">
-    <img src="photo 6.jpg" alt="Mental Health Awareness Program">
-    <img src="photo 7.jpg" alt="Doing The Right Thing Conference">
-    <img src="photo 8.jpg" alt="Ebenezer Victoria Foundation">
-  </div>
+<section id="about">
+<h2>About</h2>
+<div class="narrow">
+<p>I studied psychology at Redeemer’s University in Ede, Osun State, graduating in 2016 with a Second Class Upper degree. Since then I have worked across administration, travel operations and, for the past several years, community mental health programmes in Ibadan.</p>
+<p>That mix shaped how I think. I care about careful research, and I care just as much about whether an idea works in a classroom, a community hall or a conversation between young people.</p>
+</div>
+<div class="cols" style="margin-top:2.5rem">
+<div><h3>Psychology and behaviour</h3><p>How people think, feel, relate and behave.</p></div>
+<div><h3>Research and scholarship</h3><p>Developing research questions and evidence-informed practice.</p></div>
+<div><h3>Mental health advocacy</h3><p>Awareness, stigma reduction and open wellbeing conversations.</p></div>
+<div><h3>Community impact</h3><p>Programme coordination, volunteers and empowerment initiatives.</p></div>
+</div>
 </section>
-  <footer>
-    <p>&copy; 2025 Chidera Cindy Eziefule | Built with ♥ for my scholarship journey</p>
-  </footer>
+
+<section id="research">
+<h2>Research</h2>
+<div class="narrow">
+<p>My undergraduate thesis looked at socio-demographic determinants of emotional intelligence among nurses in Northern Nigeria. It used the Wong and Law Emotional Intelligence Scale, 385 valid responses, and statistical tests including t-tests, ANOVA and MANOVA. Full citation coming soon.</p>
+<h3 style="margin-top:2rem">Questions I am developing</h3>
+<p>These are interests, not completed findings.</p>
+<ul>
+<li>Social and personality psychology, including how romantic nostalgia affects close relationships and whether its effects last.</li>
+<li>Whether virtual reality can be used to study nostalgic experiences.</li>
+<li>How psychological research connects to real-world mental health programmes.</li>
+<li>Public policy: how social programmes are designed, delivered and judged.</li>
+</ul>
+<p>Skills: questionnaire administration, quantitative analysis, research writing and presenting findings.</p>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects and impact</h2>
+<p class="narrow" style="margin-top:-1rem;color:var(--muted)">These are Ebenezer Victoria Foundation (EVF) initiatives that I helped coordinate. EVF is a registered mental health NGO working since 2019, and these are the work of its wider team and volunteers.</p>
+<div style="margin-top:2rem">
+<div class="row"><div class="when">Ibadan schools</div><div><h3>Mental Health Awareness Tours</h3><p>School-based sessions that open conversations about mental health and reduce stigma among secondary school students.</p></div></div>
+<div class="row"><div class="when">Schools</div><div><h3>Bright Mindz Club</h3><p>A school club for mindfulness, self-care, self-esteem and emotional regulation.</p></div></div>
+<div class="row"><div class="when">Community</div><div><h3>Skill Your Future 2.0, Women Empowerment Edition</h3><p>Vocational training for women, supported by volunteers and partners.</p></div></div>
+<div class="row"><div class="when">International Women’s Day</div><div><h3>Sanitary pad distribution</h3><p>Community outreach to improve access to menstrual hygiene products.</p></div></div>
+</div>
+<div class="note"><strong>Advocacy.</strong> Since October 2026 I have been a Wellbeing Champion with the Commonwealth Youth Council’s Are You Okay? campaign, supporting wellbeing conversations among young people. This is an advocacy role. I am not a mental health professional.</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="row"><div class="when">Former staff<br>Now volunteer</div><div><h3>Programme and project coordinator, Ebenezer Victoria Foundation, Ibadan</h3><p>Coordinated community initiatives, volunteers, communications and administration for a mental health NGO. I now support EVF as a volunteer.</p></div></div>
+<div class="row"><div class="when">2017 to 2021</div><div><h3>Executive assistant, Brightway Travel &amp; Tours Ltd, Kaduna</h3><p>Managed daily operations, events, correspondence and financial records.</p></div></div>
+<div class="row"><div class="when">2016 to 2017</div><div><h3>Administrative staff, Delta State Sports Commission, Asaba</h3><p>Handled departmental correspondence, client service and filing.</p></div></div>
+<div class="row"><div class="when">2014</div><div><h3>Research assistant, Redeemer’s University Department of Psychology</h3><p>School-based data collection for psychology research.</p></div></div>
+<div class="row"><div class="when">2015 to 2016</div><div><h3>Vice President, Behavioral Sciences Students’ Association</h3><p>Student leadership at Redeemer’s University.</p></div></div>
+<div class="note"><strong>Beyond my core work.</strong> I run Deraze Studio, a nail and lash business. It is a separate creative venture alongside my psychology and community work.</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p class="narrow">I welcome conversations with researchers, organisations and collaborators.</p>
+<p><a href="mailto:derazie94@gmail.com">derazie94@gmail.com</a><br>
+<a href="https://linkedin.com/in/cindy-eziefule">LinkedIn</a><br>
+Ibadan, Nigeria</p>
+<div class="btns"><a class="btn fill" href="mailto:derazie94@gmail.com">Send an email</a><a class="btn" href="CV_Cindychiderae.pdf">Download CV</a></div>
+</section>
+</main>
+<footer>© 2026 Cindy Chidera Eziefule</footer>
 </body>
-
 </html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
